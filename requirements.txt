@@ -1,3 +1,4 @@
+--pre
 yt-dlp[default,curl-cffi]
 deno
 imageio-ffmpeg

@@ -10,3 +10,5 @@ dependencies = [
 
 [tool.vercel]
 entrypoint = "api.baixar:app"
+[tool.uv]
+prerelease = "allow"
